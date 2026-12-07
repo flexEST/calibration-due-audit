@@ -1,0 +1,7 @@
+serial,calibrated_on,result,interval_days,certificate
+TORQUE-023,2026-09-01,pass,90,T-240
+PRESS-012,2026-09-01,pass,90,P-455
+PRESS-012,2026-11-04,fail,,P-491
+PRESS-012,2026-11-08,pass,90,P-492
+SCALE-042,2026-10-01,pass,30,S-881
+SCALE-042,2026-11-05,pass,30,S-902
